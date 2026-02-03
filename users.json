@@ -1,0 +1,25 @@
+{
+  "operator1": {
+    "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "name": "Иван Петров",
+    "role": "оператор",
+    "camera_id": "CAM-001",
+    "department": "Безопасность",
+    "session_start": "2025-12-26T20:04:32.181281"
+  },
+  "admin1": {
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "name": "Мария Сидорова",
+    "role": "администратор",
+    "camera_id": "CAM-002",
+    "department": "Администрация",
+    "session_start": "2025-12-26T20:06:11.191251"
+  },
+  "observer1": {
+    "password": "b86b7df459e6a83b9f6ca6fed8c4e0d9c171b5e7370956b5d8ed8d9c3a197d9a",
+    "name": "Алексей Иванов",
+    "role": "наблюдатель",
+    "camera_id": "CAM-003",
+    "department": "Наблюдение"
+  }
+}
